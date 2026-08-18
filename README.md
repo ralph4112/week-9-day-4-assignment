@@ -100,16 +100,6 @@ Vite proxies `/api/*` to the Express server.
 3. Submit the form — STK prompt appears on the registered sandbox phone
 4. Enter PIN; callback (or poll query) resolves to success/failure
 
-## Grading checklist
-
-| Task | Points |
-| --- | --- |
-| Payment form (phone format, KES prefix, validation) | 25 |
-| Status flow (poll, success, failure, cleanup) | 25 |
-| Payments list (mask, format, badges) | 20 |
-| Clean reusable components + poll cleanup | 10 |
-| Bonus M-Pesa receipt + share | 10 |
-
 ## Notes
 
 - AI-assisted sections have short comments above them explaining what the code does.
