@@ -1,0 +1,26 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// Stores each STK Push attempt and its callback / query outcome
+model Payment {
+  id                 String   @id @default(cuid())
+  checkoutRequestId  String   @unique
+  merchantRequestId  String?
+  phoneNumber        String
+  amount             Float
+  accountReference   String?
+  transactionDesc    String?
+  status             String   @default("pending")
+  resultCode         Int?
+  resultDesc         String?
+  mpesaReceiptNumber String?
+  transactionDate    String?
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
+}
